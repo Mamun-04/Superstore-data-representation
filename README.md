@@ -1,10 +1,10 @@
 # Superstore Sales Analysis
 
-This project analyzes retail sales data using Excel, Power BI, and Python.
+This project analyzes retail sales data using Excel and Power BI.
 
 ## Contents
 
-- `Superstore.xlsx` — Raw dataset + Excel dashboards
+- `SuperStoreUS-2015.xlsx` — Raw dataset + Excel dashboards
 - `Superstore.pbix` — Interactive Power BI dashboard with slicers, KPIs, and visuals
 
 ## Key Features
@@ -12,7 +12,7 @@ This project analyzes retail sales data using Excel, Power BI, and Python.
 - Cleaned and validated data using Excel (handled missing values and duplicates)
 - Created pivot tables and calculated profit margins
 - Interactive visuals in Power BI (bar charts, slicers, KPIs, trendlines)
-- Time series forecasting using Facebook Prophet
+- Forecasting in Power BI
 
 ## Sample Insights
 
@@ -24,5 +24,4 @@ This project analyzes retail sales data using Excel, Power BI, and Python.
 
 - Excel (Data Cleaning, PivotTables, Charts)
 - Power BI (Visualizations, Slicers, Forecasts)
-- Python (pandas, Prophet, matplotlib)
 
